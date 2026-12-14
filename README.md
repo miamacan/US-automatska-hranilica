@@ -4,6 +4,17 @@ Seminarski rad iz kolegija Ugrađeni sustavi, Fakultet primijenjene matematike i
 
 Autorica: Mia Macan
 
+---
+
+## Sadržaj
+
+- [Kako radi](#kako-radi)
+- [Hardver](#hardver)
+- [Pokretanje](#pokretanje)
+- [Struktura repozitorija](#struktura-repozitorija)
+
+---
+
 ## Kako radi
 
 Kad se ljubimac približi na manje od 15 cm, servo motor na pola sekunde otvori dozator. Sljedeće hranjenje moguće je nakon 5 sekundi (kratka pauza za demonstraciju), a OLED zaslon prikazuje stanje sustava.
@@ -30,7 +41,7 @@ Kad se ljubimac približi na manje od 15 cm, servo motor na pola sekunde otvori 
 2. Instalirati biblioteke `Adafruit GFX Library`, `Adafruit SSD1306` i `ESP32Servo`.
 3. Otvoriti `hranilica/hranilica.ino`, odabrati pločicu i port te učitati kod.
 
-## Sadržaj
+## Struktura repozitorija
 
 - `hranilica/hranilica.ino`: programski kod
 - `seminarski_rad.pdf`: seminarski rad sa shemom i slikama kućišta
